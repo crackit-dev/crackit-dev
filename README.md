@@ -1,16 +1,24 @@
-## Hi there 👋
+# CrackIt Dev
 
-<!--
-**crackit-dev/crackit-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend system design practice with RADIO.
 
-Here are some ideas to get you started:
+CrackIt Dev helps engineers rehearse frontend system design interviews: scope the problem, sketch the client architecture, and defend tradeoffs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Start here
+
+- Practice free: [Email Client RADIO](https://www.crackitdev.com/practice/email-client/practice)
+- Playbook and prompts: [frontend-system-design](https://github.com/crackit-dev/frontend-system-design)
+- Broader frontend prep list: [frontend-interview-kit](https://github.com/crackit-dev/frontend-interview-kit)
+- Site: [crackitdev.com](https://www.crackitdev.com)
+
+## RADIO
+
+| Letter | Step | What good looks like |
+| --- | --- | --- |
+| R | Requirements | Users, core flows, constraints, scope |
+| A | Architecture | View, store, data access, server boundary |
+| D | Data model | Entities, fields, server vs UI state |
+| I | Interface | HTTP/WS contracts, store actions, component props |
+| O | Optimizations | Product-specific depth and tradeoffs |
+
+Read the playbook, pick a prompt, then practice the same loop with scored feedback.
